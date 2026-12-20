@@ -1,0 +1,12 @@
+GPU: Mesa Intel(R) Iris(R) Xe Graphics (ADL GT2) (OpenGLCore, 512 MB)
+Quality tier: Low  Resolution: 1280x720  targetFps: -1
+01_hero_gameplay: 176.0 fps
+02_hero_closeup: 187.9 fps
+03_waterfall: 216.0 fps
+04_river: 180.1 fps
+05_valley_wide: 151.0 fps
+06_village: 178.8 fps
+07_combat: 176.0 fps
+08_devour: 166.9 fps
+09_rain: 172.0 fps
+10_creator: 174.2 fps

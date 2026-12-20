@@ -1,0 +1,40 @@
+{
+ "entries": [
+  {
+   "material": "MI_Eyes",
+   "texture": "T_Eye_Brown"
+  },
+  {
+   "material": "MI_Hair_1",
+   "texture": "T_Hair_1_BaseColor"
+  },
+  {
+   "material": "MI_Hair_2",
+   "texture": "T_Hair_2_BaseColor"
+  },
+  {
+   "material": "MI_Peasant",
+   "texture": "T_Peasant_BaseColor"
+  },
+  {
+   "material": "MI_Ranger",
+   "texture": "T_Ranger_BaseColor"
+  },
+  {
+   "material": "MI_Regular_Female",
+   "texture": "T_Regular_Female_Dark_BaseColor"
+  },
+  {
+   "material": "MI_Regular_Male",
+   "texture": "T_Regular_Male_Dark_BaseColor"
+  },
+  {
+   "material": "MI_Superhero_Female",
+   "texture": "T_Superhero_Female_Dark_BaseColor"
+  },
+  {
+   "material": "MI_Superhero_Male",
+   "texture": "T_Superhero_Male_Dark"
+  }
+ ]
+}
